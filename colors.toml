@@ -1,0 +1,38 @@
+# Mono: one hue (sage, 100 deg), lightness only. Omarchy 4.6 semantic keys.
+mode = "dark"
+
+accent = "#dadfd8"
+selection = "#3a4137"
+selection_foreground = "#edefec"
+muted = "#81907a"
+
+background = "#1c201b"
+dark_background = "#171a16"
+darker_background = "#131511"
+lighter_background = "#262b24"
+
+foreground = "#cad1c7"
+dark_foreground = "#9ba795"
+light_foreground = "#dadfd8"
+bright_foreground = "#edefec"
+
+red = "#e5e8e3"
+yellow = "#d0d5cd"
+orange = "#c8cec5"
+green = "#bdc5ba"
+cyan = "#9ea998"
+blue = "#8b9985"
+magenta = "#aeb7a9"
+brown = "#96a290"
+
+bright_red = "#f2f3f1"
+bright_yellow = "#dde1db"
+bright_green = "#cdd3ca"
+bright_cyan = "#b0b9ac"
+bright_blue = "#a0ab9b"
+bright_magenta = "#bdc5ba"
+
+active_border_color = "#dadfd8"
+active_tab_background = "#2a2f27"
+hyprland_active_border = "#dadfd8"
+hyprland_inactive_border = "#343a31"
