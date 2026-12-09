@@ -10,5 +10,5 @@ A single-hue Omarchy 4.6 theme engineered for long-session readability. Built on
 Install directly via Omarchy:
 
 ```bash
-omarchy theme install https://github.com/berrimi/omarchy-lechin-theme
+omarchy theme install https://github.com/berrimi/omarchy-lichen-theme
 ```
