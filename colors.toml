@@ -1,4 +1,4 @@
-# Mono: one hue (sage, 100 deg), lightness only. Omarchy 4.6 semantic keys.
+# lechin: one hue (sage, 100 deg), lightness only. Omarchy 4.6 semantic keys.
 mode = "dark"
 
 accent = "#dadfd8"
