@@ -14,3 +14,7 @@ Install directly via Omarchy:
 ```bash
 omarchy theme install https://github.com/berrimi/omarchy-lichen-theme
 ```
+
+---
+
+Licensed under the [MIT License](LICENSE).
